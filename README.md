@@ -1,10 +1,6 @@
 # Automation of Employee Expense Claims — Python & OpenPyXL  
 
-> A Python-Powered Excel Automation Project for Finance Reporting  
-
----
-
-A Python automation project that takes a raw monthly employee expense claims workbook, cleans it, validates every claim's status, and builds a **status summary** and a department-wise spending summary. All of it is done in a Jupyter Notebook with OpenPyXL, with no manual work in Excel.
+A Python-based Excel automation project that takes a raw monthly employee expense claims workbook, cleans it, validates every claim's status, and builds a **status summary** and a department-wise spending summary. All of it is done in a Jupyter Notebook with OpenPyXL, with no manual work in Excel.
 
 The raw file follows a finance "bronze" naming convention (`bronze_fin_expense_claims_202612.xlsx`) and arrives with realistic problems: missing Claim IDs and misspelled or blank statuses. The notebook turns it into a clean, formatted, formula-driven report.
 
