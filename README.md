@@ -186,4 +186,4 @@ This project is open source and available under the [MIT License](LICENSE)
 
 ---
 
-> This is a self-driven project built to practice real-world Excel automation with Python. It uses a simulated finance dataset.
+> The project is built to practice real-world Excel automation with Python. It uses a simulated finance dataset.
