@@ -10,7 +10,7 @@ The raw file follows a finance "bronze" naming convention (`bronze_fin_expense_c
 
 ### Remove Blank Rows & Add a Grand Total
 
-![Remove Blank Rows and Grand Total](Images/01_remove_blank_rows_and_grand_total.png)
+![Remove Blank Rows and Grand Total](OpenPyXL_Project/Images/01_remove_blank_rows_and_grand_total.png)
 
 - Loaded the source workbook with `load_workbook()` and selected the `Claims` sheet
 - Looped through the rows **from bottom to top** (`range(ws.max_row, 1, -1)`) and deleted any row with a blank Claim ID. Going backwards matters, because deleting a row shifts everything below it
@@ -19,7 +19,7 @@ The raw file follows a finance "bronze" naming convention (`bronze_fin_expense_c
 
 ### Add a Status Check Column & Create a New Sheet
 
-![Add Check Column and New Sheet](Images/02_add_check_and_new_sheet.png)
+![Add Check Column and New Sheet](OpenPyXL_Project/Images/02_add_check_and_new_sheet.png)
 
 - Added a new **Check** column (H)
 - Looped through every claim and compared its status against the three valid values: **Approved, Pending, Rejected**
@@ -28,21 +28,21 @@ The raw file follows a finance "bronze" naming convention (`bronze_fin_expense_c
 
 ### Summarize Spending by Department
 
-![Amount by Department](Images/03_amount_by_department.png)
+![Amount by Department](OpenPyXL_Project/Images/03_amount_by_department.png)
 
 - Created the **Amount** sheet with a Department and Total column
 - Looped through the five departments (IT, Sales, Accounts, HR, Operations) and wrote a `SUMIF` formula for each, summing the Amount column where the Department matches
 
 ### Column Widths & Freeze Panes
 
-![Column Width and Freeze Panes](Images/04_column_and_freeze_panes.png)
+![Column Width and Freeze Panes](OpenPyXL_Project/Images/04_column_and_freeze_panes.png)
 
 - Set column widths for the Claims and Amount sheets so the data is readable
 - Froze the header row with `ws.freeze_panes = 'A2'`
 
 ### Professional Formatting
 
-![Formatting Alignment and Font](Images/05_format_alignment_and_font.png)
+![Formatting Alignment and Font](OpenPyXL_Project/Images/05_format_alignment_and_font.png)
 
 - Applied the same header style to all three sheets: **bold white text, centered, dark navy fill (`#17324D`)**
 - Saved the result as a separate `_updated.xlsx` file, so the **original raw file is never overwritten**
@@ -63,7 +63,7 @@ The raw file follows a finance "bronze" naming convention (`bronze_fin_expense_c
 
 ## Raw Data — Before Automation
 
-![Expense Claims Raw](Images/06_expense_claims_raw.png)
+![Expense Claims Raw](OpenPyXL_Project/Images/06_expense_claims_raw.png)
 
 The raw `Claims` sheet has 7 columns: **Claim ID, Date, Department, Employee, Category, Amount, Status**. Problems found:
 
@@ -80,7 +80,7 @@ The raw `Claims` sheet has 7 columns: **Claim ID, Date, Department, Employee, Ca
 
 ### Status Summary Sheet
 
-![Status Summary Worksheet](Images/08_status_summary_worksheet.png)
+![Status Summary Worksheet](OpenPyXL_Project/Images/08_status_summary_worksheet.png)
 
 | Status | Count |
 |--------|-------|
@@ -90,7 +90,7 @@ The raw `Claims` sheet has 7 columns: **Claim ID, Date, Department, Employee, Ca
 
 ### Amount by Department Sheet
 
-![Amount Worksheet](Images/07_amount_worksheet.png)
+![Amount Worksheet](OpenPyXL_Project/Images/07_amount_worksheet.png)
 
 | Department | Total |
 |------------|-------|
@@ -103,7 +103,7 @@ The raw `Claims` sheet has 7 columns: **Claim ID, Date, Department, Employee, Ca
 
 ### Claims Sheet (with Check column)
 
-![Claims Worksheet](Images/09_claims_worksheet.png)
+![Claims Worksheet](OpenPyXL_Project/Images/09_claims_worksheet.png)
 
 Five claims were flagged `Review` and need a human decision:
 
