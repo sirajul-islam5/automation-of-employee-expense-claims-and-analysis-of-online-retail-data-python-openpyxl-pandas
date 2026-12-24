@@ -332,12 +332,10 @@ Sales begin around 7 AM, build through the morning, stay high until about 3 PM, 
 
 ---
 
----
-
 ## License
 
 This project is open source and available under the [MIT License](LICENSE) 
 
 ---
 
-> The project is built to practice real-world Excel automation with OpenPyXL and data analysis with Pandas.
+> The projects are built to practice real-world Excel automation with OpenPyXL and data analysis with Pandas.
